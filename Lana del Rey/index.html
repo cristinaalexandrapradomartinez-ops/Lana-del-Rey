@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lana Del Rey - Fan Page</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f0f0f0;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background-color: #a30000;
+            color: white;
+            padding: 10px 0;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .image-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px; 
+            margin-top: 20px;
+        }
+        .image-container img {
+            width: 40%; 
+            max-width: 350px; 
+            height: auto;
+            border: 5px solid #a30000;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s;
+        }
+        .image-container img:hover {
+            transform: scale(1.05); /* Efecto de zoom al pasar el ratón */
+        }
+        p {
+            margin-top: 30px;
+            font-size: 1.1em;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>✨ Lana Del Rey ✨</h1>
+    </header>
+
+    <div class="image-container">
+        <img src="data:image/jpeg;base64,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"
+    </div>
+    <p>
+        Elizabeth Woolridge Grant (nacida el 21 de junio de 1985), conocida profesionalmente como <strong>Lana Del Rey</strong>, es una cantante, compositora y productora estadounidense. Su música se destaca por su estilo cinematográfico y temas de romance trágico, glamour y melancolía.
+    </p>
+    
+    <p>
+        Es una de las artistas más influyentes de su generación, con álbumes aclamados por la crítica como *Born to Die* y *Norman Fucking Rockwell!*.
+    </p>
+
+</body>
+</html>
